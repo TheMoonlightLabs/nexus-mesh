@@ -1,0 +1,13 @@
+{
+  "name": "nexus-mesh",
+  "version": "1.0.0",
+  "description": "Cross-domain multi-agent service mesh aggregator & SLA orchestrator",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["mesh", "orchestration", "multi-agent", "sla", "quant", "dispatch", "telemetry"],
+  "author": "@jules",
+  "license": "MIT"
+}
